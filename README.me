@@ -1,0 +1,36 @@
+# Email Generation Assistant with Self-Evaluation
+
+## Overview
+This project builds an AI-powered email generation assistant using LLMs.  
+It generates professional emails based on:
+- Intent
+- Key Facts
+- Tone
+
+It also evaluates output quality using custom-designed metrics and compares two prompting strategies.
+
+---
+
+## Features
+
+-  Email generation using LLM (Groq - LLaMA 3.1)
+-  Two prompt strategies:
+  - V1: Detailed & structured
+  - V2: Concise & strict
+-  Custom evaluation metrics:
+  1. Fact Recall
+  2. Length Constraint
+  3. Structural Completeness
+  4. LLM-based Semantic Score
+-  Composite scoring system
+-  CSV result storage
+-  Retry handling for API failures
+
+---
+
+## Setup
+
+### 1. Clone repo
+```bash
+git clone <your-repo-link>
+cd email_assistant
