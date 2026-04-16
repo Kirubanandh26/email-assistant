@@ -31,6 +31,60 @@ It also evaluates output quality using custom-designed metrics and compares two 
 ## Setup
 
 ### 1. Clone repo
-```bash
-git clone <your-repo-link>
+git clone https://github.com/Kirubanandh26/email-assistant.git
 cd email_assistant
+
+### 2. Create virtual environment
+python -m venv venv
+venv\Scripts\activate
+
+### 3. Install dependencies
+pip install -r requirements.txt
+
+### 4. Add API Key
+GROQ_API_KEY=your_api_key_here
+
+### 5. Run
+python main.py
+
+### 6. Output
+Console:
+Displays scores for each test case
+Shows comparison between Prompt V1 and V2
+File:
+Results stored in:results/results.csv
+
+### 7. Evaluation Strategy
+
+The system evaluates generated emails using:
+
+Fact Recall → checks if all required facts are present
+Length Score → ensures output stays within constraints
+Structure Score → validates subject, greeting, closing
+LLM Judge → compares generated vs reference email
+
+Final score is a weighted combination of all metrics.
+
+### 8. Key Insights
+Prompt V1 produces more complete and reliable emails
+Prompt V2 is more concise but may miss important details
+Trade-off observed between brevity and factual accuracy
+
+### 9. Recommendation
+Prompt V1 is recommended for production use due to better consistency in preserving key information and maintaining professional structure.
+
+### 10. Tech Stack
+Python
+Groq API (LLaMA 3.1)
+dotenv
+CSV
+
+📁 Project Structure
+email_assistant/
+│
+├── main.py
+├── requirements.txt
+├── README.md
+├── REPORT.md
+├── results/
+│   └── results.csv
