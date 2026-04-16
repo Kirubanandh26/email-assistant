@@ -46,6 +46,7 @@ Rules:
 - Include ALL facts
 - No assumptions
 - 120–150 words
+- Professional tone
 - Add subject
 
 Output:
